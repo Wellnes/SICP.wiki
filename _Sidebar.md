@@ -1,2 +1,2 @@
 **Test Side bar**
-[номе]
+[номе] (https://github.com/Wellnes/SICP/wiki)
